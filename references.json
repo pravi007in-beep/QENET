@@ -1,0 +1,822 @@
+[
+  {
+    "doi": "10.1016/j.jksuci.2024.102177",
+    "title": "EETS: An energy-efficient task scheduler in cloud computing based on improved DQN algorithm",
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0009-0005-2389-5833",
+        "authenticated-orcid": false,
+        "given": "Huanhuan",
+        "family": "Hou",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-2535-6359",
+        "authenticated-orcid": false,
+        "given": "Azlan",
+        "family": "Ismail",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": "Journal of King Saud University - Computer and Information Sciences",
+    "volume": "36",
+    "issue": "8",
+    "page": "102177",
+    "date": {
+      "date-parts": [
+        [
+          2024,
+          10
+        ]
+      ]
+    }
+  },
+  {
+    "doi": "10.1016/j.future.2024.01.002",
+    "title": "Imitation learning enabled fast and adaptive task scheduling in cloud",
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-8574-4767",
+        "authenticated-orcid": false,
+        "given": "KaiXuan",
+        "family": "Kang",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-4108-3418",
+        "authenticated-orcid": false,
+        "given": "Ding",
+        "family": "Ding",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "HuaMao",
+        "family": "Xie",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "LiHong",
+        "family": "Zhao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "YiNong",
+        "family": "Li",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "YiXuan",
+        "family": "Xie",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": "Future Generation Computer Systems",
+    "volume": "154",
+    "issue": "",
+    "page": "160-172",
+    "date": {
+      "date-parts": [
+        [
+          2024,
+          5
+        ]
+      ]
+    }
+  },
+  {
+    "doi": "10.1016/j.rineng.2025.105890",
+    "title": "EADRL: Efficiency-aware adaptive deep reinforcement learning for dynamic task scheduling in edge-cloud environments",
+    "authors": [
+      {
+        "given": "J.",
+        "family": "Anand",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5964-0473",
+        "authenticated-orcid": false,
+        "given": "B.",
+        "family": "Karthikeyan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": "Results in Engineering",
+    "volume": "27",
+    "issue": "",
+    "page": "105890",
+    "date": {
+      "date-parts": [
+        [
+          2025,
+          9
+        ]
+      ]
+    }
+  },
+  {
+    "doi": "10.1016/j.suscom.2025.101260",
+    "title": "A hybrid fuzzy logic and deep reinforcement learning algorithm for adaptive task scheduling and resource allocation in heterogeneous Fog\u2013Cloud environments",
+    "authors": [
+      {
+        "given": "Setareh",
+        "family": "Moazzami",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-4476-2512",
+        "authenticated-orcid": false,
+        "given": "Abbas",
+        "family": "Mirzaei",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mehdi",
+        "family": "Aminian",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ramin",
+        "family": "Karimi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Nasser",
+        "family": "Mikaeilvand",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": "Sustainable Computing: Informatics and Systems",
+    "volume": "49",
+    "issue": "",
+    "page": "101260",
+    "date": {
+      "date-parts": [
+        [
+          2026,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "doi": "10.1038/s41598-025-96974-9",
+    "title": "EcoTaskSched: a hybrid machine learning approach for energy-efficient task scheduling in IoT-based fog-cloud environments",
+    "authors": [
+      {
+        "given": "Asfandyar",
+        "family": "Khan",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Faizan",
+        "family": "Ullah",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Dilawar",
+        "family": "Shah",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Muhammad Haris",
+        "family": "Khan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Shujaat",
+        "family": "Ali",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Muhammad",
+        "family": "Tahir",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": "Scientific Reports",
+    "volume": "15",
+    "issue": "1",
+    "page": "12296",
+    "date": {
+      "date-parts": [
+        [
+          2025,
+          4,
+          10
+        ]
+      ]
+    }
+  },
+  {
+    "doi": "10.1038/s41598-026-35156-7",
+    "title": "A novel approach for dynamic task scheduling for IOT in fog-cloud environment",
+    "authors": [
+      {
+        "given": "A.",
+        "family": "Mindil",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ahmed Y.",
+        "family": "Hamed",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Moatamad R.",
+        "family": "Hassan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "M. Kh.",
+        "family": "Elnahary",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": "Scientific Reports",
+    "volume": "16",
+    "issue": "1",
+    "page": "5501",
+    "date": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "doi": "10.1038/s41598-025-97494-2",
+    "title": "Dynamic load balancing in cloud computing using predictive graph networks and adaptive neural scheduling",
+    "authors": [
+      {
+        "given": "K.",
+        "family": "Rajammal",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "M.",
+        "family": "Chinnadurai",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": "Scientific Reports",
+    "volume": "15",
+    "issue": "1",
+    "page": "22181",
+    "date": {
+      "date-parts": [
+        [
+          2025,
+          7,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "doi": "10.1038/s41598-025-25666-1",
+    "title": "Reinforcement learning based multi objective task scheduling for energy efficient and cost effective cloud edge computing",
+    "authors": [
+      {
+        "given": "Wenfan",
+        "family": "Zhang",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Haijiao",
+        "family": "Ou",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": "Scientific Reports",
+    "volume": "15",
+    "issue": "1",
+    "page": "41716",
+    "date": {
+      "date-parts": [
+        [
+          2025,
+          11,
+          24
+        ]
+      ]
+    }
+  },
+  {
+    "doi": "10.1038/s41598-026-49785-5",
+    "title": "Energy-constrained workflow scheduling for DVFS-enabled heterogeneous systems in cloud computing environments",
+    "authors": [
+      {
+        "given": "Wakar",
+        "family": "Ahmad",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Lohith",
+        "family": "Silaparasetti",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Priyanshu",
+        "family": "Arya",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sameer",
+        "family": "Pandya",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Pardeep",
+        "family": "Kumar",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tayyab",
+        "family": "Khan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Abdulatif",
+        "family": "Alabdulatif",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": "Scientific Reports",
+    "volume": "16",
+    "issue": "1",
+    "page": "19452",
+    "date": {
+      "date-parts": [
+        [
+          2026,
+          4,
+          27
+        ]
+      ]
+    }
+  },
+  {
+    "doi": "10.1109/ISCA59077.2024.00019",
+    "title": "Splitwise: Efficient Generative LLM Inference Using Phase Splitting",
+    "authors": [
+      {
+        "given": "Pratyush",
+        "family": "Patel",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "University of Washington"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Esha",
+        "family": "Choukse",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Microsoft"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Chaojie",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Microsoft"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Aashaka",
+        "family": "Shah",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Microsoft"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "\u00cd\u00f1igo",
+        "family": "Goiri",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Microsoft"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Saeed",
+        "family": "Maleki",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Microsoft"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ricardo",
+        "family": "Bianchini",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Microsoft"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": "2024 ACM/IEEE 51st Annual International Symposium on Computer Architecture (ISCA)",
+    "volume": "",
+    "issue": "",
+    "page": "118-132",
+    "date": {
+      "date-parts": [
+        [
+          2024,
+          6
+        ]
+      ]
+    }
+  },
+  {
+    "doi": "10.1002/spe.995",
+    "title": "CloudSim: a toolkit for modeling and simulation of cloud computing environments and evaluation of resource provisioning algorithms",
+    "authors": [
+      {
+        "given": "Rodrigo N.",
+        "family": "Calheiros",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Rajiv",
+        "family": "Ranjan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Anton",
+        "family": "Beloglazov",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "C\u00e9sar A. F.",
+        "family": "De Rose",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Rajkumar",
+        "family": "Buyya",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": "Software: Practice and Experience",
+    "volume": "41",
+    "issue": "1",
+    "page": "23-50",
+    "date": {
+      "date-parts": [
+        [
+          2010,
+          8,
+          24
+        ]
+      ]
+    }
+  }
+]

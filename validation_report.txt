@@ -1,0 +1,1 @@
+PASS future-runtime isolation, FCFS non-overlap, arrival order, energy accounting, throughput identity, shared workload hashes and run inventory
